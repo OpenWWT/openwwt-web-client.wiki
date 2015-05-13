@@ -7,10 +7,10 @@ This section contains some tips for working more efficiently in Git.
 ### Create a "blessed" Remote
 Follow these steps to create a "blessed" remote referencing the master branch of the main repository. You can use this remote to synchronize your repository with the newest version of the code from the main repository.  This procedure is optional but recommended.
 
-1. Open a command prompt and navigate to the `OpenWWT-Web` folder.
+1. Open a command prompt and navigate to the `openwwt-web-client` folder.
 1. Add a remote called "blessed". This will point to the main repo.
 	```
-	git remote add blessed https://github.com/MSRConnections/OpenWWT-Web.git
+	git remote add blessed https://github.com/OpenWWT/openwwt-web-client.git
 	```
 Once you have done this you should have two remotes: **blessed** and **origin**. To view the remotes for the current repo, use `git remote -v`.
 
